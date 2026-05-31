@@ -5,7 +5,15 @@ node_modules/
 angular-app/angular-app/node_modules
 host-app/node_modules
 svelte-app/svelte-app/node_modules
-vue-app/vue-app/node_modules
+ai-chatbox/ai-chatbox-frontend/node_modules
 Virtual-Office-App/Virtual-Office-Frontend/node_modules
 Virtual-Office-App/Virtual-Office-Backend/node_modules
 dist/
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Local database — contains user data and potentially API keys
+db.json

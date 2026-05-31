@@ -1,0 +1,28 @@
+{
+  "name": "ai-chatbox-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Chatbox micro frontend — Vue 3 + Groq AI",
+  "scripts": {
+    "dev": "vite --port 9002",
+    "build": "vite build",
+    "preview": "vite preview --port 9002"
+  },
+  "dependencies": {
+    "@vueuse/core": "^14.3.0",
+    "echarts": "^6.1.0",
+    "lucide-vue-next": "^1.0.0",
+    "markdown-it": "^14.2.0",
+    "pinia": "^3.0.4",
+    "single-spa-vue": "^2.0.0",
+    "vite-plugin-css-injected-by-js": "^3.5.2",
+    "vue": "^3.4.0",
+    "vue-echarts": "^8.0.1",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-single-spa": "^1.1.0"
+  }
+}

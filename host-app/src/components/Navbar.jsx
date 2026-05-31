@@ -6,7 +6,7 @@ import logo from "../assets/images/logo/logo.png";
 const NAV_ITEMS = [
   { label: 'Home',         path: '/'            },
   { label: 'React App',   path: '/virtual-office-3d'   },
-  { label: 'Vue App',     path: '/vue-app'     },
+  { label: 'AI Chatbox',  path: '/ai-chatbox'  },
   { label: 'Angular App', path: '/angular-app' },
   { label: 'Svelte App',  path: '/svelte-app'  },
   { label: 'Coffee App',  path: '/coffee-app'  },

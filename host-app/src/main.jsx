@@ -27,9 +27,9 @@ registerApplication({
 });
 
 registerApplication({
-  name: '@portfolio/vue-app',
-  app: () => import(/* @vite-ignore */ `${import.meta.env.VITE_VUE_APP_URL}${import.meta.env.DEV ? '/src/spa.js' : '/spa.js'}`),
-  activeWhen: ['/vue-app'],
+  name: '@portfolio/ai-chatbox',
+  app: () => import(/* @vite-ignore */ `${import.meta.env.VITE_AI_CHATBOX_URL}${import.meta.env.DEV ? '/src/spa.js' : '/spa.js'}`),
+  activeWhen: ['/ai-chatbox'],
 });
 
 registerApplication({
