@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
 import vitePluginSingleSpa from 'vite-plugin-single-spa';
+import cssInjectedByJsPlugin from 'vite-plugin-css-injected-by-js';
 
 export default defineConfig({
   plugins: [
@@ -10,6 +11,7 @@ export default defineConfig({
       serverPort: 9004,
       spaEntryPoints: 'src/spa.js',
     }),
+    cssInjectedByJsPlugin(),
   ],
   server: {
     port: 9004,
