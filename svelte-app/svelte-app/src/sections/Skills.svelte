@@ -69,7 +69,7 @@
 
 <style>
   #skills {
-    background: linear-gradient(180deg, #162236 0%, #0f172a 100%);
+    background: linear-gradient(180deg, var(--section-bg-b) 0%, var(--section-bg-a) 100%);
     border-top: 1px solid rgba(59, 130, 246, 0.08);
   }
 

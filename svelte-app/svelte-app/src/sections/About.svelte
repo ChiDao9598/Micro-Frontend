@@ -101,7 +101,7 @@
 
 <style>
   #about {
-    background: linear-gradient(180deg, #0f172a 0%, #162236 100%);
+    background: linear-gradient(180deg, var(--section-bg-a) 0%, var(--section-bg-b) 100%);
     border-top: 1px solid rgba(59, 130, 246, 0.08);
   }
 

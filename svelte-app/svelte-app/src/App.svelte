@@ -37,7 +37,7 @@
 
 <style>
   .portfolio {
-    background: #0f172a;
+    background: var(--bg);
     min-height: 100vh;
   }
 
@@ -48,10 +48,11 @@
   .footer {
     text-align: center;
     padding: 2.5rem 1.5rem;
-    background: #0d1929;
+    background: var(--footer-bg);
     border-top: 1px solid rgba(59, 130, 246, 0.08);
     font-size: 0.8rem;
-    color: #334155;
+    color: var(--footer-color);
     font-family: 'Courier New', monospace;
+    transition: background 0.3s ease, color 0.3s ease;
   }
 </style>

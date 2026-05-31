@@ -134,7 +134,7 @@
 <style>
   #contact {
     position: relative;
-    background: linear-gradient(180deg, #162236 0%, #0d1929 100%);
+    background: linear-gradient(180deg, var(--section-bg-b) 0%, var(--footer-bg) 100%);
     border-top: 1px solid rgba(59, 130, 246, 0.08);
     overflow: hidden;
     text-align: center;

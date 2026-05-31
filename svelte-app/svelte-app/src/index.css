@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 :root {
+  /* Core palette */
   --bg: #0f172a;
   --surface: #1e293b;
   --card: #243554;
@@ -18,6 +19,40 @@
   --border: rgba(59, 130, 246, 0.2);
   --glow-blue: 0 0 30px rgba(59, 130, 246, 0.25);
   --glow-cyan: 0 0 30px rgba(6, 182, 212, 0.25);
+  /* Section & chrome tokens */
+  --section-bg-a: #0f172a;
+  --section-bg-b: #162236;
+  --nav-scrolled-bg: rgba(15, 23, 42, 0.88);
+  --mobile-menu-bg: rgba(15, 23, 42, 0.97);
+  --footer-bg: #0d1929;
+  --footer-color: #334155;
+}
+
+/* ─── Light theme overrides ───────────────────────────────── */
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --surface: #f1f5f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --text-dim: #334155;
+  --text-muted: #64748b;
+  --border: rgba(59, 130, 246, 0.18);
+  --glow-blue: 0 0 24px rgba(59, 130, 246, 0.12);
+  --glow-cyan: 0 0 24px rgba(6, 182, 212, 0.12);
+  --section-bg-a: #f8fafc;
+  --section-bg-b: #eef2f8;
+  --nav-scrolled-bg: rgba(248, 250, 252, 0.92);
+  --mobile-menu-bg: rgba(248, 250, 252, 0.98);
+  --footer-bg: #e2e8f0;
+  --footer-color: #64748b;
+}
+
+[data-theme="light"] .card {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+[data-theme="light"] .card:hover {
+  box-shadow: var(--glow-blue), 0 4px 16px rgba(15, 23, 42, 0.08);
 }
 
 *, *::before, *::after {
