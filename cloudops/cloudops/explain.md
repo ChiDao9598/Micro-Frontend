@@ -97,9 +97,9 @@ Host shell → imports spa.ts → calls bootstrap() → mounts app into #single-
 
 Key difference in `spa.ts`:
 ```typescript
-{ provide: APP_BASE_HREF, useValue: '/angular-app' }
+{ provide: APP_BASE_HREF, useValue: '/cloudops' }
 ```
-This tells Angular's router that all routes live under `/angular-app`, so `/angular-app/dashboard` is treated internally as just `/dashboard`.
+This tells Angular's router that all routes live under `/cloudops`, so `/cloudops/dashboard` is treated internally as just `/dashboard`.
 
 ---
 

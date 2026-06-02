@@ -32,7 +32,7 @@ const lifecycles = singleSpaAngular({
       providers: [
         provideAnimations(),
         provideRouter(routes),
-        { provide: APP_BASE_HREF, useValue: '/angular-app' },
+        { provide: APP_BASE_HREF, useValue: '/cloudops' },
         provideStore({ settings: settingsReducer, servers: serverReducer, deployments: deploymentReducer, alerts: alertReducer, auth: authReducer, logs: logReducer }),
         provideEffects([SettingsEffects, ServerEffects, DeploymentEffects, AlertEffects, AuthEffects, LogEffects]),
       ],

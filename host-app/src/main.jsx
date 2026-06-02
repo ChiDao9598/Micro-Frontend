@@ -33,15 +33,15 @@ registerApplication({
 });
 
 registerApplication({
-  name: '@portfolio/angular-app',
-  app: () => import(/* @vite-ignore */ `${import.meta.env.VITE_ANGULAR_APP_URL}${import.meta.env.DEV ? '/src/spa.ts' : '/spa.js'}`),
-  activeWhen: ['/angular-app'],
+  name: '@portfolio/cloudops',
+  app: () => import(/* @vite-ignore */ `${import.meta.env.VITE_CLOUDOPS_URL}${import.meta.env.DEV ? '/src/spa.ts' : '/spa.js'}`),
+  activeWhen: ['/cloudops'],
 });
 
 registerApplication({
-  name: '@portfolio/svelte-app',
-  app: () => import(/* @vite-ignore */ `${import.meta.env.VITE_SVELTE_APP_URL}${import.meta.env.DEV ? '/src/spa.js' : '/spa.js'}`),
-  activeWhen: ['/svelte-app'],
+  name: '@portfolio/chidao',
+  app: () => import(/* @vite-ignore */ `${import.meta.env.VITE_CHIDAO_URL}${import.meta.env.DEV ? '/src/spa.js' : '/spa.js'}`),
+  activeWhen: ['/chidao'],
 });
 
 registerApplication({

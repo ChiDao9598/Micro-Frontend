@@ -7,8 +7,8 @@ const NAV_ITEMS = [
   { label: 'Home',         path: '/'            },
   { label: 'React App',   path: '/virtual-office-3d'   },
   { label: 'AI Chatbox',  path: '/ai-chatbox'  },
-  { label: 'Angular App', path: '/angular-app' },
-  { label: 'Svelte App',  path: '/svelte-app'  },
+  { label: 'CloudOps',    path: '/cloudops'    },
+  { label: 'Chi Dao',     path: '/chidao'      },
   { label: 'Coffee App',  path: '/coffee-app'  },
 ];
 

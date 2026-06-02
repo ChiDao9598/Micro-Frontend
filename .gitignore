@@ -2,9 +2,9 @@
 CLAUDE.md
 .claude/
 node_modules/
-angular-app/angular-app/node_modules
+cloudops/cloudops/node_modules
 host-app/node_modules
-svelte-app/svelte-app/node_modules
+chidao/chidao/node_modules
 ai-chatbox/ai-chatbox-frontend/node_modules
 Virtual-Office-App/Virtual-Office-Frontend/node_modules
 Virtual-Office-App/Virtual-Office-Backend/node_modules
